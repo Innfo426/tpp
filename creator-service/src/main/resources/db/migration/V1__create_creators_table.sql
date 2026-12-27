@@ -1,0 +1,7 @@
+CREATE TABLE creators (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(150) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    bio VARCHAR(500),
+    channel_name VARCHAR(150)
+);
